@@ -26,7 +26,7 @@
 <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-        <a class="navbar-brand" href="#">IMS</a>
+        <a class="navbar-brand" href="#">IMS(sarvesh)</a>
         <div>
             <a class="nav-link d-inline text-white" href="index.jsp">Home</a>
             <a class="nav-link d-inline text-white" href="login.jsp">Login / </a>
